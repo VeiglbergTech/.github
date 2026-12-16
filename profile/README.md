@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.veiglbergtech.com/">
-    <img img src="assets/banner.gif" alt="VeiglbergTech logo" />
+    <img img src="profile/assets/banner.gif" alt="VeiglbergTech logo" />
   </a>
 
   <h1>Welcome to my GitHub profile</h1>
